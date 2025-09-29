@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" 
+     xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+    <title>Money News Daily Podcast</title>
+    <link>https://mypodcastnow.com</link>
+    <description>Daily digest of the moves that will make markets shortly</description>
+    <language>en-us</language>
+    <copyright>(c) Second Arrow Ventures</copyright>
+    <lastBuildDate>Mon, 29 Sep 2025 23:41:39 GMT</lastBuildDate>
+    
+    <itunes:author>Jared Feldman</itunes:author>
+    <itunes:summary>Daily digest of the moves that will make markets shortly</itunes:summary>
+    <itunes:subtitle>Secure the bag</itunes:subtitle>
+    <itunes:owner>
+        <itunes:name>Jared Feldman</itunes:name>
+        <itunes:email>jafeldman1@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://drive.google.com/uc?export=view&amp;id=1yWDirRjKOobflG6J8sUgq7V9erlMf238"/>
+    <itunes:category text="Business">
+        <itunes:category text="Investing"/>
+    </itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:keywords>Money, Markets, Investing, News</itunes:keywords>
+    
+    <atom:link href="https://jafeldman12025.github.io/podcast-rss-feed/feed.xml" rel="self" type="application/rss+xml"/>
+    
+    <item>
+        <title>Money News Daily - Sep 29, 2025</title>
+        <link>https://mypodcastnow.com</link>
+        <description><![CDATA[Good morning, today is September 25th, and here is your Money News Daily. We start with the Federal Reserve's preferred inflation gauge, which showed mixed signals yesterday that kept markets on edge. The Personal Consumption Expenditures price index rose 2.7% year-over-year in August, exactly matching economist expectations, while the core measure held steady at 2.9%. What's particularly interesting here is that consumer spending jumped 0.6% in August, but this growth was primarily driven by high-income households benefiting from strong stock market gains and rising home values. Why does this matter? This PCE data is the Fed's go-to inflation measure, and it directly influences interest rate decisions. The steady readings support the case for continued rate cuts, which explains why stocks rallied yesterday with the Dow climbing 300 points and the S&P 500 gaining 0.6%. The dollar weakened while Treasury yields remained flat. Markets are now pricing in two more quarter-point rate cuts this year. However, investors should note the growing divide in consumer behavior - while wealthy households are spending freely, lower-income families are increasingly feeling the pinch from tariff impacts. Turning to energy markets, oil prices posted their biggest weekly gain in three months, surging over 4% as geopolitical tensions escalated. Ukrainian attacks on Russian energy infrastructure have raised serious supply concerns, pushing Brent crude above $70 per barrel. This represents a significant shift as geopolitical risk premiums return to oil markets after months of relative calm. The implications extend beyond energy companies, which certainly benefited from the surge. Higher oil prices could reignite inflation concerns and impact consumer spending patterns, potentially complicating the Fed's easing path. Energy sector investors should watch whether these tensions persist, as sustained higher oil prices could affect Federal Reserve policy calculations. In trade policy news, President Trump announced new tariffs that sent shockwaves through specific sectors. A 25% tariff on imported heavy trucks takes effect October 1st, alongside 30% tariffs on upholstered furniture. The market reaction was swift and telling - Paccar, maker of Peterbilt trucks, surged 5% while furniture retailers like RH and Wayfair fell 3 to 4%. This signals continued trade protectionism that could add to inflation pressures while creating winners and losers across industries. Domestic manufacturers may benefit from import protection, but retailers dependent on foreign goods face margin pressure that could ultimately hit consumers. The M&A market delivered a blockbuster story with Electronic Arts surging 15% on reports of a potential $50 billion private equity buyout. A consortium including Silver Lake and Saudi Arabia's Public Investment Fund could announce what would be the largest leveraged buyout ever as soon as next week. This deal suggests private equity firms see value in mature tech companies with strong cash flow generation. It could also trigger more consolidation in the gaming sector, where companies are seeking scale to compete in an increasingly expensive content creation environment. On the retail front, Costco delivered a mixed earnings report that offers insights into consumer behavior. The warehouse giant beat earnings expectations with $5.87 per share and revenue of $86.16 billion, but same-store sales growth of 6.4% marked the second consecutive quarter of deceleration. Despite beating estimates, shares fell nearly 3%. As a bellwether for consumer health, Costco's results suggest shoppers are becoming more selective even as they continue spending. The membership model provides stability, but the growth deceleration warrants attention across the broader retail sector. Finally, Intel's ongoing turnaround efforts took an interesting turn as the chipmaker approached Apple, Taiwan Semiconductor, and other companies about potential investments. Intel shares rose 4% on hopes that strategic partnerships could help the company regain competitiveness in an industry where it has lost significant ground. This represents broader questions about U.S. semiconductor competitiveness and manufacturing reshoring efforts. Any partnerships could reshape industry dynamics and support America's technology independence goals. Looking at the broader market picture, we're seeing resilience despite underlying tensions. Major indexes posted gains Friday while ending the week lower overall. The key themes emerging are sticky inflation pressures, geopolitical risks affecting energy markets, evolving trade policies, and increasingly selective consumer spending. Investors are carefully balancing Fed dovishness against persistent price pressures and ongoing supply chain disruptions. Markets appear cautiously optimistic, but volatility remains elevated as these crosscurrents continue to play out. That's your Money News Daily. Stay informed, stay invested.]]></description>
+        <pubDate>Mon, 29 Sep 2025 23:41:39 GMT</pubDate>
+        <guid isPermaLink="false">mg5rvz3glehyz9let1</guid>
+        
+        <enclosure url="https://zapier-dev-files.s3.amazonaws.com/cli-platform/20358/Efzo2yLhO0RRkANuG5TLNmrmIYWzVPIAScyNc48vIovx8x1ooDcez0fBzU2mi0q-pNxJOHadjSkfMs--jV3PwjCpz_33nC5SuWWHKIqFudUh_r6ppmCSQ-L2g5gzQMiupJ9CHU0ZG5etI2A8LBxB8J4tTbvquVLJkdR3Wb5i39Y" 
+                   type="audio/mpeg" 
+                   length="5000000"/>
+        
+        <itunes:author>Jared Feldman</itunes:author>
+        <itunes:subtitle>Money News Daily - Sep 29, 2025</itunes:subtitle>
+        <itunes:summary><![CDATA[Good morning, today is September 25th, and here is your Money News Daily. We start with the Federal Reserve's preferred inflation gauge, which showed mixed signals yesterday that kept markets on edge. The Personal Consumption Expenditures price index rose 2.7% year-over-year in August, exactly matching economist expectations, while the core measure held steady at 2.9%. What's particularly interesting here is that consumer spending jumped 0.6% in August, but this growth was primarily driven by hi...]]></itunes:summary>
+        <itunes:duration>5:00</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+        <itunes:keywords>Money, Markets, Investing, News</itunes:keywords>
+    </item>
+    
+</channel>
+</rss>
